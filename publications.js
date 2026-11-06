@@ -15,7 +15,7 @@ var data = {
         {
         "img": "images_output/ijcv_splaco.png",
         "title": "SplatCo: Structure-View Collaborative Gaussian Splatting for Detail-Preserving Rendering of Large-Scale Unbounded Scenes",
-        "authors": "Haihong Xiao†, Jianan Zou†, Yuxin Zhou, Ying He, Wenxiong Kang",
+        "authors": "Haihong Xiao*, Jianan Zou, Yuxin Zhou, Ying He, Wenxiong Kang*",
         "journal": "International Journal of Computer Vision (<b>IJCV, CCF-A</b>), Accepted",
         "year": 2026,
         },
