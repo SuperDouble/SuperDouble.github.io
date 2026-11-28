@@ -1,333 +1,301 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Haihong Xiao - Academic Homepage">
-  <meta name="keywords" content="Haihong Xiao, 3D Vision, Scene Reconstruction, Spatial Intelligence">
-  <title>Haihong Xiao | 肖海鸿</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Haihong Xiao — Lecturer and Master's Supervisor at Hefei University of Technology. 3D Computer Vision, Scene Reconstruction, Multi-Agent Systems, Spatial Intelligence." name="description"/>
+<title>Haihong Xiao (肖海鸿) - Hefei University of Technology</title>
+<!-- Original content: https://github.com/SuperDouble/SuperDouble.github.io
+     Independent layout inspired by https://miaowang.me/ (Allan Lab style).
+MIT License
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="images/space.png">
+Copyright (c) 2025 Chaofeng Chen
 
-  <!-- External Libraries -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons/css/academicons.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-  <!-- Custom Styles -->
-  <link rel="stylesheet" type="text/css" href="css/style_new.css">
-  <link rel="stylesheet" type="text/css" href="css/fonts.css">
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-  <!-- jQuery -->
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+-->
+<style>
+:root {
+  --nav:#182555; --link:#23238e; --ink:#303030; --muted:#666;
+  --rule:#e2e2e2; --paper:#fff; --accent:#a12a2a;
+  --width:1100px;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth; scroll-padding-top:75px}
+body {margin:0; background:var(--paper); color:var(--ink);
+      font:15px/1.62 "Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+a {color:var(--link); text-decoration:none}
+a:hover,a:focus-visible {text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #717db2;outline-offset:3px}
+nav {background:var(--nav);color:#fff; min-height:51px; position:sticky;top:0;z-index:10}
+.nav-inner {width:min(100% - 40px,var(--width));margin:auto;display:flex;align-items:center;justify-content:space-between;min-height:51px;gap:22px}
+.brand {color:#fff;white-space:nowrap;font-size:18px;font-weight:400;letter-spacing:.1px}
+.nav-links {display:flex;gap:0;align-items:stretch;flex-wrap:wrap}
+.nav-links a {color:#eceef6;display:flex;align-items:center;padding:14px 12px;font-size:14px}
+.nav-links a:hover,.nav-links a[aria-current="page"] {background:#ffffff14;color:white;text-decoration:none}
+main {width:min(100% - 48px,var(--width));margin:32px auto 40px}
+.profile {display:flex;align-items:center;gap:35px;min-height:190px;margin:0 0 22px 0}
+.portrait {position:relative;flex:0 0 170px;width:170px;height:190px;display:flex;align-items:center;justify-content:center;background:#f4f4f4;overflow:hidden}
+.portrait img {display:block;width:100%;height:100%;object-fit:contain;position:relative;z-index:1}
+.portrait .photo-fallback {position:absolute;color:#888;font-size:26px;letter-spacing:2px}
+.profile-info {flex:1;min-width:0}
+.profile h1 {font-size:25px;line-height:1.25;margin:0 0 10px;font-weight:600;color:#292929}
+.profile h1 span {font-size:21px;font-weight:500;white-space:nowrap}
+.profile-line {font-size:16px;margin:4px 0;line-height:1.5}
+.profile-links {margin:11px 0 6px;font-weight:600;font-size:15px}
+.profile-links a {white-space:nowrap}
+.profile-email {margin:6px 0 0}
+section {border-top:1px solid var(--rule);padding:18px 0 15px;scroll-margin-top:65px}
+h2.section-title {font-size:19px;font-weight:650;line-height:1.4;margin:0 0 13px;color:#272727}
+h2 .section-icon {font-size:17px;margin-right:5px;vertical-align:1px}
+h3 {font-size:16px;font-weight:600;margin:14px 0 6px}
+p {margin:0 0 10px}
+.bio-text {text-align:justify}
+.cn-text {line-height:1.85}
+ul {margin:5px 0 10px;padding-left:24px}
+li {margin:3px 0}
+.research-label {font-weight:600;margin:15px 0 4px}
+.recruit-highlight {color:var(--accent)}
+.recruit {margin-top:8px}
+.news-list {list-style:none;padding:0 0 0 10px;margin:0}
+.news-item {display:grid;grid-template-columns:12px 83px 12px minmax(0,1fr);gap:6px;align-items:baseline;margin:5px 0}
+.news-item time {font-variant-numeric:tabular-nums;white-space:nowrap;color:#414141}
+.news-item .bar {color:#aaa}
+.award-list {margin-bottom:4px}
+.award-year {font-weight:600;white-space:nowrap;margin-right:7px}
+.services {margin-bottom:10px}
+.pub-note {font-size:13px;color:var(--muted);margin-bottom:15px}
+.compact-pubs {padding-left:23px;margin:0}
+.compact-pubs li {padding:0 0 6px;margin:0 0 7px;line-height:1.6}
+.venue-tag {font-weight:700;color:#23238e;white-space:nowrap}
+.paper-title {font-weight:600;color:#292929}
+.author-self {font-weight:700;color:#303030;text-decoration:none}
+
+.full-list-link {margin:0 0 12px}
+.publication-year {font-size:21px;font-weight:600;margin:0 0 17px;line-height:1.3}
+.year-section {padding-top:19px;padding-bottom:7px}
+.paper-row {display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px;margin:0 0 24px;align-items:start}
+.paper-figure {margin:0;aspect-ratio:16/10;background:#fafafa;border:1px solid #e5e5e5;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.paper-figure img {width:100%;height:100%;object-fit:contain;display:block}
+.paper-meta {padding-top:1px}
+.paper-meta p {margin:0 0 5px;line-height:1.5}
+.paper-meta .paper-title {font-size:15.5px}
+.paper-meta .paper-venue {font-style:italic;color:#444}
+.paper-meta .paper-venue b {font-style:normal}
+sup {font-size:75%;line-height:0}
+.archive-title {font-size:25px;margin:0 0 10px;font-weight:600}
+.jump-links {font-size:14px;color:#666;margin-bottom:19px}
+.jump-links a {margin-right:14px}
+details {margin:13px 0 0}
+summary {color:var(--link);cursor:pointer}
+.visitor-section {text-align:center;color:var(--muted);font-size:13px}
+.visitor-section button {background:#fff;border:1px solid #c5c5c5;border-radius:3px;padding:5px 11px;cursor:pointer;color:var(--link);font:inherit}
+.visitor-map {max-width:350px;margin:10px auto}
+footer {border-top:1px solid #e1e1e1;background:#f5f5f5;color:#666;text-align:center;padding:20px 24px 23px;font-size:13px}
+footer p {margin:2px 0}
+@media(max-width:700px) {
+  main {width:calc(100% - 32px);margin:23px auto 30px}
+  .nav-inner {width:calc(100% - 24px);gap:2px;flex-wrap:wrap;padding-top:9px}
+  .brand {font-size:16px}
+  .nav-links {width:100%}
+  .nav-links a {font-size:12px;padding:8px 8px}
+  .profile {gap:18px;align-items:flex-start;min-height:0}
+  .portrait {width:112px;height:137px;flex-basis:112px}
+  .profile h1 {font-size:21px;margin:0 0 6px}
+  .profile h1 span {font-size:17px}
+  .profile-line {font-size:14px}
+  .profile-links,.profile-email {font-size:13px;overflow-wrap:anywhere}
+  .bio-text {text-align:left}
+  h2.section-title {font-size:18px}
+  .news-item {grid-template-columns:8px 68px 7px minmax(0,1fr);gap:4px;font-size:14px}
+  .news-list {padding-left:0}
+  .paper-row {grid-template-columns:125px minmax(0,1fr);gap:12px}
+  .paper-meta .paper-title {font-size:14px}
+  .paper-meta p {font-size:13.5px}
+  html {scroll-padding-top:110px}
+}
+@media(max-width:420px) {
+  .profile {gap:13px}
+  .portrait {width:85px;height:110px;flex-basis:85px}
+  .profile h1 span {display:inline-block}
+  .paper-row {grid-template-columns:1fr;gap:10px;margin-bottom:26px}
+  .paper-figure {width:100%;max-width:210px}
+}
+@media(prefers-reduced-motion:reduce) {html{scroll-behavior:auto}}
+@media print {nav,.visitor-section {display:none} main {width:100%;margin:0} footer {background:white} .paper-row{break-inside:avoid} a{color:inherit}}
+
+footer .visitor-section {border-top:0;padding:0 0 10px;margin:0 auto}
+
+/* Full Publication List: native, keyboard-accessible collapsed disclosure. */
+#full-publications .publication-disclosure {margin:0}
+#full-publications .publication-disclosure > summary {
+  cursor:pointer; color:var(--link); font-size:19px;
+  font-weight:600; line-height:1.4; padding:0;
+}
+#full-publications .publication-disclosure > summary h2 {
+  display:inline; font-size:inherit; font-weight:inherit; color:inherit; margin:0;
+}
+#full-publications .publication-disclosure[open] > summary {margin-bottom:14px}
+#full-publications .publication-disclosure > summary:hover {text-decoration:underline}
+#full-publications .publication-disclosure > summary::marker {color:var(--link)}
+#full-publications .compact-pubs {margin-top:10px}
+@media (max-width:700px) {
+  #full-publications .publication-disclosure > summary {font-size:18px}
+}
+
+/* Publication distinction */
+.paper-meta .paper-honor {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+</style>
 </head>
-
 <body>
-  <!-- Navigation Bar -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <div class="nav-brand">Haihong Xiao</div>
-      <div class="nav-menu">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#activities">Activities</a>
-        <a href="#awards">Awards</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Main Content -->
-  <main class="main-wrapper">
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="profile-header">
-        <div class="profile-image">
-          <img src="images_output/me.jpg" alt="Haihong Xiao" style="border-radius: 10px;">
-        </div>
-        <div class="profile-info">
-          <h1 class="profile-name">
-            Haihong Xiao
-            <span class="profile-name-cn">肖海鸿</span>
-          </h1>
-
-          <div class="profile-title">
-            <p class="title-en">Lecturer & Master's Supervisor @ <a href="https://www.hfut.edu.cn/" target="_blank">Hefei University of Technology (HFUT)</a></p>
-            <p class="title-cn">合肥工业大学 计算机与信息学院 讲师、硕士生导师</p>
-          </div>
-
-          <div class="profile-contact">
-            <p><i class="fas fa-envelope"></i> hhxiaowv [at] gmail.com</p>
-          </div>
-
-          <div class="profile-links">
-            <a href="https://scholar.google.com/citations?user=8AV-HUYAAAAJ&hl=zh-CN" target="_blank" class="social-btn google-scholar">
-              <i class="ai ai-google-scholar"></i> Google Scholar
-            </a>
-            <a href="https://orcid.org/0000-0002-3543-9262" target="_blank" class="social-btn orcid">
-              <i class="bi bi-file-person"></i> ORCID
-            </a>
-            <a href="https://faculty.hfut.edu.cn/xiaohaihong/zh_CN/index/528793/list/index.htm" target="_blank" class="social-btn chinese-homepage">
-              <i class="fas fa-home"></i> 中文主页
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bio Section with English and Chinese -->
-      <div class="bio-section">
-        <div class="bio-content">
-          <p class="bio-en">
-          I am a lecturer and master's supervisor at the School of Computer Science and Information Engineering, Hefei University of Technology (HFUT). Before joining HFUT, I received my Ph.D. from South China University of Technology (SCUT) in June 2025. During my Ph.D., I was a CSC-sponsored visiting Ph.D. student at Nanyang Technological University (NTU), Singapore, from 2023 to 2024, working with <a href="https://personal.ntu.edu.sg/yhe/" style="color: blue;">Prof. Ying He</a>. My research interest lies in the field of <strong>3D Computer Vision</strong>, particularly including 3D reconstruction, scene understanding, multi-agent systems, and spatial intelligence. Over the past five years, I have published <strong>over 20</strong> papers in prestigious venues, including leading journals (<strong>IJCV, TIP, TVCG, TITS, TMM</strong>) and top-tier conferences (<strong>ICCV, ACM MM</strong>). I am also a co-inventor of 7 invention patents. I serve on the Technical Program Committee for Pacific Graphics (PG) 2026, and as a reviewer for leading journals and conferences such as IEEE TPAMI, TIP, TVCG, TITS，TCSVT, TMM, ICLR, AAAI, and ACM MM.
-          </p>
-
-          <p class="bio-cn">
-         肖海鸿，四川达州人，合肥工业大学计算机与信息学院讲师、硕士生导师。2025年6月获得华南理工大学工学博士学位。2023年至2024年，受国家留学基金委（CSC）资助，赴新加坡南洋理工大学进行联合培养，合作导师为<a href="https://personal.ntu.edu.sg/yhe/" style="color: blue;">贺英</a>教授。主要研究方向为<strong>3D视觉、场景重建、多智能体系统与空间智能</strong>。近五年，在国际权威期刊（<strong>IJCV、TIP、TVCG、TITS、TMM</strong>）及顶级会议（<strong>ICCV、ACM MM</strong>）上发表论文<strong>20余篇</strong>，申请/授权发明专利7项。担任Pacific Graphics (PG) 2026会议技术程序委员会委员。同时担任IEEE TPAMI, TIP、TVCG、TITS、TCSVT、TMM等权威期刊，以及ICLR、AAAI、ACM MM等知名会议的审稿人。
-          </p>
-        </div>
-      </div>
-
-      <!-- Recruitment Notice -->
-      <div class="notice-box">
-        <div class="notice-title">
-          <i class="fas fa-bullhorn"></i> Openings
-        </div>
-        <div class="notice-content">
-          <p class="notice-en">
-            We welcome self-motivated undergraduate students and prospective Master's students
-            (<span class="highlight-text">2027 and later</span>) to join our group. Our research focuses on
-            <strong>3D Computer Vision, Scene Reconstruction, and Spatial Intelligence</strong>.
-            Interested students are welcome to contact me via email with their CV and transcript.
-          </p>
-          <p class="notice-cn">
-            欢迎积极主动、对科研感兴趣的本科生，以及计划于<span class="highlight-text">2027级及以后</span>加入课题组的硕士研究生联系我们。课题组主要研究方向包括<strong>3D视觉、场景重建、多智能体与空间智能</strong>。有意向的同学请发送邮件，并附上个人简历与成绩单。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- News Section -->
-    <section id="news" class="section">
-      <h2 class="section-title">
-        <i class="fas fa-newspaper"></i> News
-      </h2>
-      <div class="news-container">
-        <ul class="news-list">
-          <li><span class="news-date">2026-10</span> One paper accepted to <strong>International Journal of Computer Vision (IJCV)</strong>!</li>
-          <li><span class="news-date">2026-09</span> One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</li>
-          <li><span class="news-date">2026-07</span> One paper accepted to <strong>IEEE Transactions on Visualization and Computer Graphics (TVCG)</strong>!</li>
-          <li><span class="news-date">2026-07</span> One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</li>
-          <li><span class="news-date">2026-07</span> One paper accepted to <strong>ACM International Conference on Multimedia (ACM MM)</strong>!</li>
-          <li><span class="news-date">2026-05</span> Invited to serve on the <strong>Technical Program Committee</strong> for Pacific Graphics (PG) 2026!</li>
-          <li><span class="news-date">2025-12</span> Granted qualification to supervise Master's students!</li>
-          <li><span class="news-date">2025-11</span> One paper accepted to <strong>IEEE Transactions on Image Processing (TIP)</strong>!</li>
-          <li><span class="news-date">2025-11</span> One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</li>
-          <li><span class="news-date">2025-06</span> One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</li>
-          <li><span class="news-date">2024-12</span> One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</li>
-          <li><span class="news-date">2024-10</span> Awarded the <strong>2024 National Scholarship</strong> (1st place)!</li>
-          <li><span class="news-date">2024-06</span> One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</li>
-          <li><span class="news-date">2023-12</span> One paper accepted to <strong>IEEE Transactions on Intelligent Transportation Systems (TITS)</strong>!</li>
-          <li><span class="news-date">2023-06</span> One paper accepted to <strong>IEEE/CVF International Conference on Computer Vision (ICCV)</strong>!</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Publications Section -->
-    <section id="publications" class="section">
-      <div class="section-header">
-        <h2 class="section-title">
-          <i class="fas fa-file-alt"></i> Publications
-        </h2>
-        <p class="section-note">(<sup>†</sup> equal contribution, <sup>*</sup> corresponding author.)</p>
-      </div>
-
-      <div id="full-list-publication">
-        <h3>Recent Papers</h3>
-        <ul class="journal"></ul>
-      </div>
-    </section>
-
-    <!-- Professional Activities Section -->
-    <section id="activities" class="section">
-      <h2 class="section-title">
-        <i class="fas fa-users"></i> Professional Activities
-      </h2>
-
-      <div class="activity-group">
-        <h3 class="activity-subtitle">
-          <i class="fas fa-journal-whills"></i> Journal Reviewer
-        </h3>
-        <ul class="activity-list">
-          <li>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li>
-          <li>IEEE Transactions on Image Processing (TIP)</li>
-          <li>IEEE Transactions on Visualization and Computer Graphics (TVCG)</li>
-          <li>IEEE Transactions on Multimedia (TMM)</li>
-          <li>IEEE Transactions on Intelligent Transportation Systems (TITS)</li>
-          <li>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</li>
-          <li>IEEE Transactions on Computational Imaging (TCI)</li>
-          <li>IEEE Internet of Things Journal (IOTJ)</li>
-          <li>Information Fusion (INF)</li>
-          <li>Pattern Recognition (PR)</li>
-          <li>Neural Networks (NN)</li>
-          <li>Knowledge-based Systems (KBS)</li>
-          <li>Neurocomputing (NC)</li>
-        </ul>
-      </div>
-
-      <div class="activity-group">
-        <h3 class="activity-subtitle">
-          <i class="fas fa-chalkboard-teacher"></i> Conference Reviewer
-        </h3>
-        <ul class="activity-list">
-          <li>International Conference on Learning Representations (ICLR)</li>
-          <li>AAAI Conference on Artificial Intelligence (AAAI)</li>
-          <li>ACM International Conference on Multimedia (ACM MM)</li>
-          <li>Pacific Graphics (PG)</li>
-          <li>Pattern Recognition and Computer Vision (PRCV)</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Awards Section -->
-    <section id="awards" class="section">
-      <h2 class="section-title">
-        <i class="fas fa-trophy"></i> Awards
-      </h2>
-      <ul class="award-list">
-        <li>
-          <div class="award-year">2024</div>
-          <div class="award-content">
-            <strong>National Scholarship</strong> (Top 1%, 1st place) <span class="award-cn">国家奖学金</span>
-          </div>
-        </li>
-        <li>
-          <div class="award-year">2024</div>
-          <div class="award-content">
-            <strong>President's Scholarship</strong>, South China University of Technology (Top 5%) <span class="award-cn">校长奖学金</span>
-          </div>
-        </li>
-        <li>
-          <div class="award-year">2023</div>
-          <div class="award-content">
-            <strong>China Scholarship Council (CSC) Scholarship</strong> <span class="award-cn">国家留学基金委奖学金</span>
-          </div>
-        </li>
-        <li>
-          <div class="award-year">2023</div>
-          <div class="award-content">
-            <strong>President's Scholarship</strong>, South China University of Technology (Top 5%) <span class="award-cn">校长奖学金</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-
-    <!-- Visitor Map -->
-    <section class="visitor-section">
-      <div class="visitor-map">
-        <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=Ao4TjNJFYoOSwSjW7CQS1NUt6DpakU_Qbt4YzaxlD-E&cl=ffffff&w=a"></script>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <p>&copy; 2026 Haihong Xiao. All rights reserved.</p>
-    <p>Last updated: October 2026</p>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="publications.js"></script>
-  <script type="text/javascript">
-    $(function () {
-      loadPublications(data['publications'], data['fields'], data['author_links'], 'Haihong Xiao');
-    })
-  </script>
-  <script>
-    function loadPublications(publications, fields, author_links, fullName) {
-      for (let i = 0; i < publications.length; ++i) {
-        let p = publications[i],
-          dest = 'journal' in p ? 'journal' : 'conference' in p ? 'conference' : 'preprint',
-          links = ''
-
-        for (let f in fields) {
-          if (p[f]) {
-            links += `<li class="list-inline-item"><a href="${p[f]}" target="_blank">[${fields[f]}]</a></li>`;
-          }
-        }
-
-        for (let f in author_links) {
-          p['authors'] = p['authors'].replace(f, `<a href="${author_links[f]}" target="_blank">${f}</a>`)
-        }
-
-        if ("bibtex" in p) {
-          links += '<li class="list-inline-item">' +
-            '  <a href="javascript:void(0)" class="bibtex">[BibTeX]</a>' +
-            '</li>'
-        }
-
-        if ("github" in p) {
-          links += `<li>${p['github'] ? '<a href="' + p['github'] + '" target="_blank"><img class="imgbadge" src="https://img.shields.io/github/stars/' + p['github'].split('/').slice(-2).join('/') + '?style=social"></a>' : ''}</li>`
-        }
-
-        if ("oral" in p) {
-          p['year'] = `${p['year']} (<span style='color:red;'>${p['oral']}</span>)`
-        }
-
-        let fullVenue = `${p[dest].trim() ? p[dest] + ', ' : 'arXiv Preprint, '}${p['year']}.`;
-        let extra = `${p['impact_factor'] ? ' (IF = ' + p['impact_factor'] + ')' : ''} ${p['note'] || ''}`;
-        let hlClass = ("highlight" in p && p['highlight']) ? ' pub-item-hl' : '';
-
-        let inlineLinks = '';
-        for (let f in fields) {
-          if (p[f]) inlineLinks += ` <a href="${p[f]}" target="_blank" class="pub-link">[${fields[f]}]</a>`;
-        }
-
-        // Build publication item with image
-        let imageHtml = '';
-        if (p['img']) {
-          imageHtml = `<div class="pub-image"><img src="${p['img']}" alt="${p['title']}"></div>`;
-        }
-
-        $('#full-list-publication ul.' + dest).append(
-          `<li class="pub-item${hlClass}">
-             ${imageHtml}
-             <div class="pub-content">
-               <p class="pub-title">${p['title'].trim()}</p>
-               <p class="pub-authors">${p['authors'].replace(fullName, '<b>' + fullName + '</b>')}</p>
-               <p class="pub-venue">${fullVenue}${extra}<span class="pub-links">${inlineLinks}</span></p>
-             </div>
-           </li>`
-        );
-      }
-    }
-
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-
-    // Navbar scroll effect
-    window.addEventListener('scroll', function() {
-      const navbar = document.querySelector('.navbar');
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    });
-  </script>
+<nav aria-label="Main navigation"><div class="nav-inner"><a class="brand" href="#about">Haihong Xiao</a><div class="nav-links"><a aria-current="page" href="#about">Home</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#activities">Activities</a><a href="#awards">Awards</a></div></div></nav>
+<main>
+<header class="profile" id="about">
+<div class="portrait">
+<span aria-hidden="true" class="photo-fallback">HX</span>
+<img alt="Haihong Xiao" height="190" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='https://superdouble.github.io/images_output/me.jpg';}else{this.hidden=true;this.style.display='none';}" src="images_output/me.jpg" width="170"/>
+</div>
+<div class="profile-info">
+<h1>Haihong Xiao <span lang="zh-CN">（肖海鸿）</span></h1>
+<p class="profile-line"><strong>Lecturer &amp; Master's Supervisor</strong></p>
+<p class="profile-line">School of Computer Science and Information Engineering</p>
+<p class="profile-line"><a href="https://www.hfut.edu.cn/">Hefei University of Technology (HFUT)</a></p>
+<p class="profile-line" lang="zh-CN">合肥工业大学 计算机与信息学院 讲师、硕士生导师</p>
+<p class="profile-links">[<a href="https://scholar.google.com/citations?user=8AV-HUYAAAAJ&amp;hl=zh-CN">Google Scholar</a>]   [<a href="https://orcid.org/0000-0002-3543-9262">ORCID</a>]   [<a href="https://faculty.hfut.edu.cn/xiaohaihong/zh_CN/index/528793/list/index.htm">中文主页</a>]</p>
+<p class="profile-email">Email: <a href="mailto:hhxiaowv@gmail.com">hhxiaowv [at] gmail.com</a></p>
+</div>
+</header>
+<section aria-labelledby="bio-title">
+<h2 class="section-title" id="bio-title"><span aria-hidden="true" class="section-icon">📌</span>Short Bio</h2>
+<p class="bio-text">
+I am originally from Dazhou, Sichuan, China. I am a lecturer and master's supervisor at the School of Computer Science and Information Engineering, Hefei University of Technology (HFUT). Before joining HFUT, I received my Ph.D. from South China University of Technology (SCUT) in June 2025. During my Ph.D., I was a CSC-sponsored visiting Ph.D. student at Nanyang Technological University (NTU), Singapore, from 2023 to 2024, working with <a href="https://personal.ntu.edu.sg/yhe/">Prof. Ying He</a>.
+My research interest lies in the field of <strong>3D Computer Vision</strong>, particularly including 3D reconstruction, scene understanding, multi-agent systems, and spatial intelligence. Over the past five years, I have published <strong>over 20</strong> papers in prestigious venues, including leading journals (<strong>IJCV, TIP, TVCG</strong>) and top-tier conferences (<strong>ICCV, ACM MM</strong>). I am also a co-inventor of 7 invention patents.
+I serve on the Technical Program Committee for Pacific Graphics (PG) 2026, and as a reviewer for leading journals and conferences such as IEEE TPAMI, TIP, TVCG, TITS, TCSVT, TMM, ICLR, AAAI, and ACM MM.
+</p>
+<p class="bio-text cn-text" lang="zh-CN">肖海鸿，四川达州人，合肥工业大学计算机与信息学院讲师、硕士生导师。2025年6月获得华南理工大学工学博士学位。2023年至2024年，受国家留学基金委（CSC）资助，赴新加坡南洋理工大学进行联合培养，合作导师为<a href="https://personal.ntu.edu.sg/yhe/">贺英</a>教授。主要研究方向为<strong>3D视觉、场景重建、多智能体系统与空间智能</strong>。近五年，在国际权威期刊（<strong>IJCV、TIP、TVCG</strong>）及顶级会议（<strong>ICCV、ACM MM</strong>）上发表论文<strong>20余篇</strong>，申请/授权发明专利7项。担任Pacific Graphics (PG) 2026会议技术程序委员会委员。同时担任IEEE TPAMI, TIP、TVCG、TITS、TCSVT、TMM等权威期刊，以及ICLR、AAAI、ACM MM等知名会议的审稿人。</p>
+<p class="research-label">🚀 Recent research interests:</p>
+<ul>
+<li>3D Computer Vision</li>
+<li>3D Reconstruction and Scene Understanding</li>
+<li>Multi-Agent Systems</li>
+<li>Spatial Intelligence</li>
+</ul>
+</section>
+<section aria-labelledby="openings-title" id="openings">
+<h2 class="section-title" id="openings-title"><span aria-hidden="true" class="section-icon">🔔</span>To Chinese Students 关于招生</h2>
+<p class="recruit">
+We welcome motivated undergraduate students interested in research, the College Students' Innovation and Entrepreneurship Training Program, or undergraduate graduation project (thesis) supervision, as well as prospective Master's students (<strong class="recruit-highlight">2027 and later</strong>). Our research focuses on <strong>3D Computer Vision, Scene Reconstruction, Multi-Agent Systems, and Spatial Intelligence</strong>. Interested students are welcome to contact me via email with their CV and transcript.
+</p>
+<p class="recruit cn-text" lang="zh-CN">
+欢迎有意开展科研实践、参与大学生创新创业训练计划（大创）或寻求毕业设计（论文）指导的本科生，以及<strong class="recruit-highlight">2027级及以后</strong>有意加入课题组的硕士研究生。课题组主要研究方向包括<strong>3D视觉、场景重建、多智能体与空间智能</strong>。有意向的同学请发送邮件，并附上个人简历与成绩单。
+</p>
+</section>
+<section aria-labelledby="news-title" id="news">
+<h2 class="section-title" id="news-title"><span aria-hidden="true" class="section-icon">📣</span>News</h2>
+<ul class="news-list">
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-10">2026/10</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>International Journal of Computer Vision (IJCV)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-09">2026/09</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-07">2026/07</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Visualization and Computer Graphics (TVCG)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-07">2026/07</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-07">2026/07</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>ACM International Conference on Multimedia (ACM MM)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2026-05">2026/05</time><span aria-hidden="true" class="bar">|</span><span>Invited to serve on the <strong>Technical Program Committee</strong> for Pacific Graphics (PG) 2026!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2025-12">2025/12</time><span aria-hidden="true" class="bar">|</span><span>Granted qualification to supervise Master's students!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2025-11">2025/11</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Image Processing (TIP)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2025-11">2025/11</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2025-06">2025/06</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2024-12">2024/12</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Multimedia (TMM)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2024-10">2024/10</time><span aria-hidden="true" class="bar">|</span><span>Awarded the <strong>2024 National Scholarship</strong> (1st place)!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2024-06">2024/06</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2023-12">2023/12</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE Transactions on Intelligent Transportation Systems (TITS)</strong>!</span></li>
+<li class="news-item"><span aria-hidden="true">•</span><time datetime="2023-06">2023/06</time><span aria-hidden="true" class="bar">|</span><span>One paper accepted to <strong>IEEE/CVF International Conference on Computer Vision (ICCV)</strong>!</span></li>
+</ul>
+<p><a href="allnews.html">… See all news</a></p></section>
+<section aria-labelledby="publications-title" id="publications">
+<h2 class="section-title" id="publications-title"><span aria-hidden="true" class="section-icon">⭐</span>Selected Publications (See <a aria-controls="full-publications-details" aria-expanded="false" href="#full-publications" id="full-publications-link">Full Publication List</a>)</h2>
+<article class="paper-row" id="selected-paper-1">
+<figure aria-label="Empty publication image placeholder" class="paper-figure" data-image-path="images_output/selected_splatco.png"><img alt="SplatCo: Structure-View Collaborative Gaussian Splatting for Detail-Preserving Rendering of Large-Scale Unbounded Scenes" loading="lazy" src="images_output/selected_splatco.png"/></figure>
+<div class="paper-meta">
+<p class="paper-title">SplatCo: Structure-View Collaborative Gaussian Splatting for Detail-Preserving Rendering of Large-Scale Unbounded Scenes</p>
+<p class="paper-authors"><strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Yuxin Zhou, Ying He, Wenxiong Kang</p>
+<p class="paper-venue">International Journal of Computer Vision (<b>IJCV, CCF-A</b>), Accepted, 2026.</p>
+</div>
+</article><article class="paper-row" id="selected-paper-2">
+<figure aria-label="Empty publication image placeholder" class="paper-figure" data-image-path="images_output/selected_tip_ssc.png"><img alt="Enhanced Geometry and Semantics for Camera-based 3D Semantic Scene Completion" loading="lazy" src="images_output/selected_tip_ssc.png"/></figure>
+<div class="paper-meta">
+<p class="paper-title">Enhanced Geometry and Semantics for Camera-based 3D Semantic Scene Completion</p>
+<p class="paper-authors"><strong class="author-self">Haihong Xiao</strong>, Wenxiong Kang, Yulan Guo, Hao Liu, Ying He</p>
+<p class="paper-venue">IEEE Transactions on Image Processing (<b>TIP, CCF-A</b>), 35:1-13, December, 2025.</p>
+<p class="paper-honor">IEEE SPS Top 25 Most-Downloaded TIP Articles (2025–2026)</p></div>
+</article><article class="paper-row" id="selected-paper-3">
+<figure aria-label="Empty publication image placeholder" class="paper-figure" data-image-path="images_output/selected_tvcg_geosem.png"><img alt="Geometry-Semantics Co-Regularization for Gaussian Splatting in Indoor Reconstruction" loading="lazy" src="images_output/selected_tvcg_geosem.png"/></figure>
+<div class="paper-meta">
+<p class="paper-title">Geometry-Semantics Co-Regularization for Gaussian Splatting in Indoor Reconstruction</p>
+<p class="paper-authors"><strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Yanan Zhang, Wenxiong Kang, Ying He, Wei Jia</p>
+<p class="paper-venue">IEEE Transactions on Visualization and Computer Graphics (<b>TVCG, CCF-A</b>), Accepted, 2026.</p>
+</div>
+</article><article class="paper-row" id="selected-paper-4">
+<figure aria-label="Empty publication image placeholder" class="paper-figure" data-image-path="images_output/selected_tmm_geogaussian.png"><img alt="Geometry-Aware 3D Gaussian Representation for Real-Time Rendering of Large-Scale Scenes" loading="lazy" src="images_output/selected_tmm_geogaussian.png"/></figure>
+<div class="paper-meta">
+<p class="paper-title">Geometry-Aware 3D Gaussian Representation for Real-Time Rendering of Large-Scale Scenes</p>
+<p class="paper-authors"><strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Shuai Xing, Pengcheng Li, Wenxiong Kang</p>
+<p class="paper-venue">IEEE Transactions on Multimedia (<b>TMM, CCF-A</b>), 28:4888-4903, March, 2026.</p>
+</div>
+</article><article class="paper-row" id="selected-paper-5">
+<figure aria-label="Empty publication image placeholder" class="paper-figure" data-image-path="images_output/selected_tits_ssc.png"><img alt="Instance-Aware Monocular 3D Semantic Scene Completion" loading="lazy" src="images_output/selected_tits_ssc.png"/></figure>
+<div class="paper-meta">
+<p class="paper-title">Instance-Aware Monocular 3D Semantic Scene Completion</p>
+<p class="paper-authors"><strong class="author-self">Haihong Xiao</strong>, Hongbin Xu, Wenxiong Kang, Yuqiong Li</p>
+<p class="paper-venue">IEEE Transactions on Intelligent Transportation Systems (<b>TITS</b>), 25(7):6543-6554, July, 2024.</p>
+</div>
+</article></section>
+<section aria-labelledby="full-publications-title" id="full-publications"><details class="publication-disclosure" id="full-publications-details"><summary><h2 class="section-title" id="full-publications-title">Full Publication List</h2></summary><ul class="compact-pubs"><li><span class="venue-tag">[IJCV '26]</span> <strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Yuxin Zhou, Ying He, Wenxiong Kang. <span class="paper-title">SplatCo: Structure-View Collaborative Gaussian Splatting for Detail-Preserving Rendering of Large-Scale Unbounded Scenes</span>. <em>International Journal of Computer Vision (<b>IJCV, CCF-A</b>), Accepted, 2026.</em></li><li><span class="venue-tag">[TMM '26]</span> Juan An, Zhaoshui He, <strong class="author-self">Haihong Xiao</strong>, Jing Guo, Zhijie Lin, Wenqing Su, Ji Tan. <span class="paper-title">Holistic 3D Scene Reconstruction with Mamba and Implicit Neural Representation</span>. <em>IEEE Transactions on Multimedia (<b>TMM, CCF-A</b>), Accepted, September, 2026.</em></li><li><span class="venue-tag">[TVCG '26]</span> <strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Yanan Zhang, Wenxiong Kang, Ying He, Wei Jia. <span class="paper-title">Geometry-Semantics Co-Regularization for Gaussian Splatting in Indoor Reconstruction</span>. <em>IEEE Transactions on Visualization and Computer Graphics (<b>TVCG, CCF-A</b>), Accepted, 2026.</em></li><li><span class="venue-tag">[TMM '26]</span> <strong class="author-self">Haihong Xiao</strong>, Jianan Zou, Shuai Xing, Pengcheng Li, Wenxiong Kang. <span class="paper-title">Geometry-Aware 3D Gaussian Representation for Real-Time Rendering of Large-Scale Scenes</span>. <em>IEEE Transactions on Multimedia (<b>TMM, CCF-A</b>), 28:4888-4903, March, 2026.</em></li><li><span class="venue-tag">[TCSVT '26]</span> Hao Wang, Chaobo Zhang, Wenxiong Kang, Cao Liu, <strong class="author-self">Haihong Xiao</strong>, Jiarong Li, Xiaojun Liang, Weihua Gui. <span class="paper-title">PHT-Net: Physics-Guided Heat Transfer Network for Interpretable and Efficient Rotary Kiln Condition Recognition</span>. <em>IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), Early Access, 2026.</em></li><li><span class="venue-tag">[TIP '25]</span> <strong class="author-self">Haihong Xiao</strong>, Wenxiong Kang, Yulan Guo, Hao Liu, Ying He. <span class="paper-title">Enhanced Geometry and Semantics for Camera-based 3D Semantic Scene Completion</span>. <em>IEEE Transactions on Image Processing (<b>TIP, CCF-A</b>), 35:1-13, December, 2025.</em></li><li><span class="venue-tag">[TMM '25]</span> Yiping Xie, <strong class="author-self">Haihong Xiao</strong>, Wenxiong Kang. <span class="paper-title">Tri2plane: Advancing Neural Implicit Surface Reconstruction for Indoor Scenes</span>. <em>IEEE Transactions on Multimedia (<b>TMM, CCF-A</b>), 27:4910-4923, May, 2025.</em></li><li><span class="venue-tag">[TCSVT '25]</span> <strong class="author-self">Haihong Xiao</strong>, Wenxiong Kang, Hao Liu, Yuqiong Li, Ying He. <span class="paper-title">Semantic Scene Completion via Semantic-aware Guidance and Interactive Refinement Transformer</span>. <em>IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), 35(5):4212-4225, May, 2025.</em></li><li><span class="venue-tag">[TCSVT '24]</span> <strong class="author-self">Haihong Xiao</strong>, Ying He, Hao Liu, Wenxiong Kang, Yuqiong Li. <span class="paper-title">Point Cloud Completion via Self-projected View Augmentation and Implicit Field Constraint</span>. <em>IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), 34(11):11564-11578, November, 2024.</em></li><li><span class="venue-tag">[TITS '24]</span> <strong class="author-self">Haihong Xiao</strong>, Hongbin Xu, Wenxiong Kang, Yuqiong Li. <span class="paper-title">Instance-Aware Monocular 3D Semantic Scene Completion</span>. <em>IEEE Transactions on Intelligent Transportation Systems (<b>TITS</b>), 25(7):6543-6554, July, 2024.</em></li><li><span class="venue-tag">[TCSVT '24]</span> Wencong Gu, <strong class="author-self">Haihong Xiao</strong>, Xueyan Zhao, Wenxiong Kang. <span class="paper-title">EA-MVSNet: Learning Error-Awareness for Enhanced Multi-View Stereo</span>. <em>IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), 34(12):12127-12141, December, 2024.</em></li><li><span class="venue-tag">[TIM '24]</span> <strong class="author-self">Haihong Xiao</strong>, Wenxiong Kang, Yuqiong Li, Hongbin Xu. <span class="paper-title">Text-Free Controllable 3-D Point Cloud Generation</span>. <em>IEEE Transactions on Instrumentation and Measurement (<b>IEEE TIM</b>), 73:1-12, January, 2024.</em></li><li><span class="venue-tag">[TIM '23]</span> <strong class="author-self">Haihong Xiao</strong>, Hongbin Xu, Wenxiong Kang, Yuqiong Li. <span class="paper-title">Multi-Dimensional Graph Interactional Network for Progressive Point Cloud Completion</span>. <em>IEEE Transactions on Instrumentation and Measurement (<b>IEEE TIM</b>), 72:1-12, December, 2023.</em></li><li><span class="venue-tag">[TCSVT '23]</span> <strong class="author-self">Haihong Xiao</strong>, Yuqiong Li, Wenxiong Kang, Qiuxia Wu. <span class="paper-title">Distinguishing and Matching-Aware Unsupervised Point Cloud Completion</span>. <em>IEEE Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>), 33(9):5160-5173, September, 2023.</em></li><li><span class="venue-tag">[ICCV '23]</span> Zisheng Chen, Hongbin Xu, Weitao Chen, Zhipeng Zhou, <strong class="author-self">Haihong Xiao</strong>, Baigui Sun, Xuansong Xie, Wenxiong Kang. <span class="paper-title">PointDC: Unsupervised Semantic Segmentation of 3D Point Clouds via Cross-modal Distillation and Super-Voxel Clustering</span>. <em>IEEE/CVF International Conference on Computer Vision (<b>ICCV, CCF-A</b>), 14244-14253, Paris, France, October 01-06, 2023.</em></li><li><span class="venue-tag">[ACM MM '23]</span> Hongbin Xu, Weitao Chen, Yang Liu, Zhipeng Zhou, <strong class="author-self">Haihong Xiao</strong>, Baigui Sun, Xuansong Xie, Wenxiong Kang. <span class="paper-title">Semi-supervised Deep Multi-view Stereo</span>. <em>The 31st ACM International Conference on Multimedia (<b>ACM MM, CCF-A</b>), 4616-4625, Ottawa ON, Canada, October 28–November 3, 2023.</em></li></ul></details><script>
+(function () {
+  const details = document.getElementById('full-publications-details');
+  const link = document.getElementById('full-publications-link');
+  if (!details || !link) return;
+  link.addEventListener('click', function () { details.open = true; });
+  details.addEventListener('toggle', function () {
+    link.setAttribute('aria-expanded', String(details.open));
+  });
+})();
+</script></section>
+<section aria-labelledby="services-title" id="activities">
+<h2 class="section-title" id="services-title"><span aria-hidden="true" class="section-icon">📚</span>Academic Services</h2>
+<ul><li><strong>Technical Program Committee Member:</strong> Pacific Graphics (PG) 2026</li></ul>
+<h3>Journal Reviewer</h3>
+<ul class="services"><li>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li><li>IEEE Transactions on Image Processing (TIP)</li><li>IEEE Transactions on Visualization and Computer Graphics (TVCG)</li><li>IEEE Transactions on Multimedia (TMM)</li><li>IEEE Transactions on Intelligent Transportation Systems (TITS)</li><li>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</li><li>IEEE Transactions on Computational Imaging (TCI)</li><li>IEEE Internet of Things Journal (IOTJ)</li><li>Information Fusion (INF)</li><li>Pattern Recognition (PR)</li><li>Neural Networks (NN)</li><li>Knowledge-based Systems (KBS)</li><li>Neurocomputing (NC)</li></ul>
+<h3>Conference Reviewer</h3>
+<ul class="services"><li>International Conference on Learning Representations (ICLR)</li><li>AAAI Conference on Artificial Intelligence (AAAI)</li><li>ACM International Conference on Multimedia (ACM MM)</li><li>Pacific Graphics (PG)</li><li>Pattern Recognition and Computer Vision (PRCV)</li></ul>
+</section><section aria-labelledby="awards-title" id="awards">
+<h2 class="section-title" id="awards-title"><span aria-hidden="true" class="section-icon">🏆</span>Selected Awards</h2>
+<ul class="award-list">
+<li><span class="award-year">2024</span> <strong>National Scholarship</strong> (Top 1%, 1st place) <span lang="zh-CN">国家奖学金</span></li><li><span class="award-year">2024</span> <strong>President's Scholarship</strong>, South China University of Technology (Top 5%) <span lang="zh-CN">校长奖学金</span></li><li><span class="award-year">2023</span> <strong>China Scholarship Council (CSC) Scholarship</strong> <span lang="zh-CN">国家留学基金委奖学金</span></li><li><span class="award-year">2023</span> <strong>President's Scholarship</strong>, South China University of Technology (Top 5%) <span lang="zh-CN">校长奖学金</span></li>
+</ul>
+</section></main>
+<footer><section aria-label="Visitor map" class="visitor-section"><div class="visitor-map" id="visitor-map"><script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=Ao4TjNJFYoOSwSjW7CQS1NUt6DpakU_Qbt4YzaxlD-E&amp;cl=ffffff&amp;w=a" type="text/javascript"></script></div><noscript>Enable JavaScript to view the visitor map.</noscript></section>
+<p>© 2026 Haihong Xiao. All rights reserved.</p>
+<p>Last updated: October 2026</p>
+</footer>
 </body>
 </html>
